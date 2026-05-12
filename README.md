@@ -23,6 +23,11 @@ git clone https://github.com/tu-usuario/crud-microservice.git
 cd crud-microservice
 ```
 
+Setup de .env
+
+NEXT_PUBLIC_API_URL='Api de AWS'
+NEXT_PUBLIC_COGNITO_TOKEN='Token de cognito de AWS'
+
 ### 2. Instalar dependencias
 
 ```bash
