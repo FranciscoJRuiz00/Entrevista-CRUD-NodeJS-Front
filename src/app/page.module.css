@@ -1,0 +1,149 @@
+.root {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #f0f0f0;
+}
+
+/* TOAST */
+.toast {
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+.toastOk  { background: #0f2e0f; color: #6ee66e; border: 1px solid #1f4d1f; }
+.toastErr { background: #2e0f0f; color: #e66e6e; border: 1px solid #4d1f1f; }
+
+/* MAIN */
+.main { }
+
+.hint {
+  color: #555;
+  font-size: 14px;
+  padding: 40px 0;
+  text-align: center;
+}
+
+/* TABLE */
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  text-align: left;
+  padding: 10px 14px;
+  color: #666;
+  font-weight: 500;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid #222;
+}
+
+.table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #1a1a1a;
+  color: #ccc;
+}
+
+.table tr:hover td {
+  background: #141414;
+  color: #f0f0f0;
+}
+
+.idCell {
+  color: #555;
+  font-size: 13px;
+}
+
+.rowActions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+/* FORM */
+.formCard {
+  max-width: 480px;
+}
+
+.formTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #f0f0f0;
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #888;
+}
+
+/* BUTTONS */
+.btnPrimary {
+  background: #f0f0f0;
+  color: #0d0d0d;
+  font-weight: 600;
+  padding: 9px 20px;
+}
+
+.btnGhost {
+  background: transparent;
+  color: #888;
+  border: 1px solid #333;
+  padding: 9px 20px;
+}
+.btnGhost:hover { color: #f0f0f0; border-color: #555; opacity: 1; }
+
+.btnEdit {
+  background: transparent;
+  color: #888;
+  border: 1px solid #2a2a2a;
+  font-size: 12px;
+  padding: 5px 12px;
+}
+.btnEdit:hover { color: #f0f0f0; border-color: #444; opacity: 1; }
+
+.btnDelete {
+  background: transparent;
+  color: #c0504040;
+  border: 1px solid #2a1515;
+  font-size: 12px;
+  padding: 5px 12px;
+}
+.btnDelete:hover { color: #e07070; border-color: #4d2020; opacity: 1; }
+
+.formActions {
+  display: flex;
+  gap: 10px;
+}
