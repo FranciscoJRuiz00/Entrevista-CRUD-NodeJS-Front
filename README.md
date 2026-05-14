@@ -1,4 +1,4 @@
-# CRUD Microservice — Node.js + MySQL
+# CRUD Microservice — Node.js + React
 
 FRONT-END de Microservicio REST para operaciones CRUD sobre registros de personas.  
 Desarrollado con **Node.js** y **REACT**, listo para correr local o desplegarse en **AWS Lambda + API Gateway**.

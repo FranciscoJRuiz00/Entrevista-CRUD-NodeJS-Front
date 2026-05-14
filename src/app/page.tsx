@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 import styles from './page.module.css'
 
-// ── CONFIG ────────────────────────────────────────────────────────────────────
+//Config
 const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3000'
 const TOKEN   = process.env.NEXT_PUBLIC_COGNITO_TOKEN || ''
 
@@ -13,7 +13,7 @@ function apiHeaders(): HeadersInit {
   return h
 }
 
-// ── TYPES ─────────────────────────────────────────────────────────────────────
+//Interface del registro
 interface Registro {
   id: number
   nombre_completo: string
@@ -28,14 +28,14 @@ type Screen = 'list' | 'create' | 'edit'
 
 const BLANK = { nombre_completo: '', rfc: '', correo: '', codigo_postal: '' }
 
-// ── COMPONENT ─────────────────────────────────────────────────────────────────
+//Page
 export default function Page() {
-  const [screen,    setScreen]    = useState<Screen>('list')
-  const [registros, setRegistros] = useState<Registro[]>([])
-  const [editing,   setEditing]   = useState<Registro | null>(null)
-  const [form,      setForm]      = useState(BLANK)
-  const [loading,   setLoading]   = useState(false)
-  const [msg,       setMsg]       = useState<{ text: string; ok: boolean } | null>(null)
+  const [screen,setScreen]    = useState<Screen>('list')
+  const [registros,setRegistros] = useState<Registro[]>([])
+  const [editing,setEditing]   = useState<Registro | null>(null)
+  const [form,setForm]      = useState(BLANK)
+  const [loading,setLoading]   = useState(false)
+  const [msg,setMsg]       = useState<{ text: string; ok: boolean } | null>(null)
 
   // load list once on mount
   useEffect(() => { loadList() }, []) // eslint-disable-line react-hooks/exhaustive-deps
@@ -45,8 +45,7 @@ export default function Page() {
     setTimeout(() => setMsg(null), 3500)
   }
 
-  // ── API CALLS ──────────────────────────────────────────────────────────────
-
+  //API CALLS
   async function loadList() {
     setLoading(true)
     try {
@@ -237,7 +236,7 @@ export default function Page() {
           </>
         )}
 
-        {/* ── CREATE ── */}
+        {/* Crear */}
         {screen === 'create' && (
           <div className={styles.formCard}>
             <h2 className={styles.formTitle}>Nuevo registro</h2>
@@ -270,7 +269,7 @@ export default function Page() {
   )
 }
 
-// ── FORM FIELDS ───────────────────────────────────────────────────────────────
+//Campos de registro
 function FormFields({
   form,
   setField,
